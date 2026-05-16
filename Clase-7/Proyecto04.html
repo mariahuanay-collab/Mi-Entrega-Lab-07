@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto 04 - Inscripción de Paciente - Telemedicina</title>
+    <style>
+        form { width: 500px; margin: auto; font-family: Arial, }
+        fieldset { margin-bottom: 20px; padding: 15px; border: 1px solid #ccc; }
+        input[type="text"], input[type="date"], input[type="tel"], input[type="file"] 
+        select { width: 95%; margin-top: 5px; }
+        h1 { text-align: center; }
+    </style>
+</head>
+<body>
+
+    <h1>Inscripción de Paciente</h1>
+
+    <form action="/registrar_paciente.php" method="post">
+        
+        <fieldset>
+            <legend>Datos Personales</legend>
+            <label for="dni">DNI (8 dígitos):</label><br>
+           
+            <input type="text" id="dni" name="dni" placeholder="12345678" 
+                   pattern="[1-9]{8}" title="Debe ingresar exactamente 8 números" required><br><br>
+
+            <label for="birth">Fecha de Nacimiento:</label><br>
+            <input type="date" id="birth" name="birth" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Historial Médico</legend>
+            <label for="emergency">Contacto de Emergencia:</label><br>
+            <input type="tel" id="emergency" name="emergency" 
+                   placeholder="Ej. 987654321" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Documentación</legend>
+            <label for="seguro">Adjuntar Seguro (PDF):</label><br>
+            <input type="file" id="seguro" name="seguro_file" accept=".pdf" required><br><br>
+
+            <button type="submit">Registrar Paciente</button><br>
+            <hr>
+        <a href="../index.html" class="enlace-volver" text-align>Volver al Menú Principal</a>  
+        </fieldset> 
+
+    </form>
+
+</body>
+</html>

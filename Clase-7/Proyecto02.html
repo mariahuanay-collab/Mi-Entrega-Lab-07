@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto 02 - Registro TechConf 2026</title>
+    <style>
+       fieldset { width: 450px; margin: auto; padding: 20px; font-family: Arial, sans-serif;}
+        h1 { text-align: center; }
+        input[type="text"], input[type="email"], input[type="url"], 
+        select { width: 95%; padding: 5px; }
+    </style>
+
+</head>
+<body>
+
+    <h1>Registro TechConf 2026</h1>
+
+    <form action="/registrar_asistencia.php" method="post">
+        <fieldset>
+            <legend>Datos del Asistente</legend>
+
+            <label for="fullname">Nombre Completo:</label><br>
+            <input type="text" id="fullname" name="fullname" 
+                   placeholder="Ej. Juan Pérez" required><br><br>
+
+            <label for="email">Correo Electrónico:</label><br>
+            <input type="email" id="email" name="email" 
+                   placeholder="juan@correo.com" required><br><br>
+
+            <label for="profile">Perfil (LinkedIn/GitHub):</label><br>
+            <input type="url" id="profile" name="profile" 
+                   placeholder="https://github.com/usuario" required><br><br>
+
+            <label for="charla">Seleccione Categoría de Charla:</label><br>
+            <select id="charla" name="charla" required>
+                <option value="" disabled selected>Seleccione una opción</option>
+                <optgroup label="Frontend">
+                    <option value="react">React Hooks Avanzado</option>
+                    <option value="css">CSS Grid y Flexbox</option>
+                </optgroup>
+                <optgroup label="Backend">
+                    <option value="node">Microservicios con Node.js</option>
+                    <option value="sql">Optimización de Queries SQL</option>
+                </optgroup>
+            </select><br><br>
+
+            <p>Talleres de interés:</p>
+            <input type="checkbox" id="ai" name="talleres" value="IA">
+            <label for="ai">Inteligencia Artificial</label><br>
+            
+            <input type="checkbox" id="cyber" name="talleres" value="Ciberseguridad">
+            <label for="cyber">Ciberseguridad</label><br><br>
+
+            <button type="submit">Registrar Asistencia</button>
+            <hr>
+        <a href="../index.html" class="enlace-volver" text-align>Volver al Menú Principal</a>    
+        </fieldset>
+        
+    </form>    
+
+</body>
+</html>

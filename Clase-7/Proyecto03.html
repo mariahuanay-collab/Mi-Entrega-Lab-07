@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto 03 - Evaluación de Desempeño</title>
+    <style>
+        fieldset { width: 450px; margin: auto; padding: 20px; font-family: Arial, }
+        h1 { text-align: center; }
+        input[type="text"], 
+        textarea { width: 95%;}
+    </style>
+</head>
+<body>
+
+    <h1>Evaluación de Desempeño</h1>
+
+    <form action="/enviar_evaluacion.php" method="post">
+        <fieldset>
+            <legend>RR.HH. - Calificación de Empleado</legend>
+
+            <label for="dept_input">Departamento:</label><br>
+            <input list="departamentos" id="dept_input" name="departamento" required>
+            <datalist id="departamentos">
+                <option value="Sistemas">
+                <option value="Contabilidad">
+                <option value="Ventas">
+                <option value="Recursos Humanos">
+            </datalist>
+            <br><br>
+
+            <label for="prod">Productividad (1 al 10):</label><br>
+            <input type="range" id="prod" name="productividad" 
+                   min="1" max="10" step="1" value="5"><br><br>
+
+            <p>Nivel de satisfacción del líder:</p>
+            <input type="radio" id="alta" name="satisfaccion" value="Alta" required>
+            <label for="alta">Alta</label>
+            
+            <input type="radio" id="media" name="satisfaccion" value="Media">
+            <label for="media">Media</label><br><br>
+
+            <label for="feedback">Observaciones (Máx. 200 caracteres):</label><br>
+            <textarea id="feedback" name="feedback" rows="4" 
+                      maxlength="200" placeholder="Escriba aquí..."></textarea><br><br>
+
+            <button type="submit">Enviar Evaluación</button>
+            <hr>
+        <a href="../index.html" class="enlace-volver" text-align>Volver al Menú Principal</a>   
+        </fieldset>
+    </form>
+    
+</body>
+</html>

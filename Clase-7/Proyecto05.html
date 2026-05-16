@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto 05 - Reserva de Laboratorio</title>
+    <style>
+        form { width: 450px; margin: auto; font-family: Arial, sans-serif; }
+        fieldset { padding: 20px; border: 1px solid #ccc; }
+        input[type="time"], input[type="number"],
+         select { width: 95%; margin-top: 5px; }
+        h1 { text-align: center; }
+        .buttons { margin-top: 15px; }
+    </style>
+</head>
+<body>
+
+    <h1>Reserva de Laboratorio</h1>
+
+    <form action="/reservar.php" method="post">
+        <fieldset>
+            <legend>Solicitud de Recursos</legend>
+
+            <label for="start_time">Hora de Inicio:</label><br>
+            <input type="time" id="start_time" name="start_time" required>
+            <br><br>
+
+            <label for="students">Cantidad de Alumnos (Máx. 30):</label><br>
+            <input type="number" id="students" name="students" min="1" max="30" required>
+            <br><br>
+
+            <label for="software">Software Requerido (Ctrl + clic para varios):</label><br>
+            <select id="software" name="software" size="4" multiple required>
+                <option value="vscode">Visual Studio Code</option>
+                <option value="sqlserver">SQL Server</option>
+                <option value="jdk17">JDK 17</option>
+                <option value="python">Python 3.10</option>
+            </select>
+            <br><br>
+
+            <div class="buttons">
+                <button type="submit">Reservar</button>
+                <button type="reset">Limpiar Formulario</button>
+            </div>
+            <hr>
+        <a href="../index.html" class="enlace-volver" text-align>Volver al Menú Principal</a>  
+        </fieldset>
+    </form>a
+
+</body>
+</html>
